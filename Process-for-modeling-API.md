@@ -7,6 +7,22 @@
   1. customer
   1. other customers
 
-##What are the activities (of the participants)?
+##I. What are the activities (of the participants)?
 * What are the goals involved?
 * Be specific about what each participant actually does, and most importantly, the **order** that things are occurring.
+
+##II. Break the activities into steps
+* Pay close attention to how these are ordered, and who is performing this
+
+##III. Create API  definitions
+1. identify the resources
+  - find the nouns
+  - think about how you will model these (ie. collection, object, line items)
+1. take the actions we've already specified and map these into HTTP verbs
+  - for the most part, you want to stick with the basic ones: 
+    * Create
+    * Read
+    * Update
+    * Delete
+    * Patch
+ 
