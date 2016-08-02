@@ -25,4 +25,9 @@
     * Update
     * Delete
     * Patch
- 
+
+##IV. Validate your API - the most **important** step
+1. Map out each flow with the actions and resources you have defined
+1. Fill in any gaps, and assign them to resources as necessary
+  - if you are having a hard time - this is a red flag, go back and make sure you did not miss something
+
