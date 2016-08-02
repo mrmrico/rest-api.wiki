@@ -96,5 +96,5 @@ Except for a single fixed entry point, a client does not assume that any particu
     * start at page 1, then navigate to different pages based on the choices you make (ie. links)
     * at every point in the API, you can do different things with the API, and the different things are represented by links
   - An API can provide an object mapping of name of the resource and the url they are mapped to
-    * `curl https://api.github.com/`
+    * example, run in bash: `curl https://api.github.com/`
 
