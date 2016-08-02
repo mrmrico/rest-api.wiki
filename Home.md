@@ -10,5 +10,5 @@ This wiki will review best practices when designing effective API's that conform
 
 ###Additional Info:
 - Mike Amundsen and API craft mailing list
-- [RESTfest.org](www.restfest.org)
+- [RESTfest.org](https://www.restfest.org)
 
