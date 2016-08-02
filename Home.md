@@ -6,3 +6,9 @@ This wiki will review best practices when designing effective API's that conform
 1. [Design Approaches](Design-Approaches)
 1. [Process to Model API](Process-for-modeling-API)
 1. [Resource Relationships](Resource-Relationships)
+1. [HTTP Overview and REST Constraints](HTTP-overview)
+
+###Additional Info:
+- Mike Amundsen and API craft mailing list
+- [RESTfest.org](www.restfest.org)
+
