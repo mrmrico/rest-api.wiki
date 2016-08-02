@@ -32,7 +32,7 @@ The 300 series is used when a resource has moved
 
 **Note**: there are various additional headers that can be used to convey more info, such as an API's max rate limit (how many requests are available and when they reset). There are entirely optional.
 
-##Constraints
+# REST Constraints
 ###I. API should be designed to be used in client-server architecture.
 Client-server example: web browser and web server
 - server should host the data and some business logic
