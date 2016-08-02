@@ -1,5 +1,5 @@
 ##Welcome to the rest-api wiki!
-This wiki will review best practices when designing effective API's that conform to REST specs.
+This wiki will review best practices when designing effective API's that conform to REST.
 
 ##Table of Contents
 1. [Affordance](Affordance)
