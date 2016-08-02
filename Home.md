@@ -1,3 +1,4 @@
-Welcome to the rest-api wiki!
+##Welcome to the rest-api wiki!
 
-[Affordance](Affordance)
+##Table of Contents
+1. [Affordance](Affordance)
