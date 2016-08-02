@@ -8,3 +8,9 @@
     - can be the hardest option since gap between when the reqs are defined and when you actually get business logic
 1. Facade
   * middle ground, you take advantage of existing business systems but shape them to what you need
+
+##Tips for modeling API's
+###Rules
+1. Don't worry about the tools
+2. Have a consistent process
+3. Doesn't count unless its written down. **Document everything!!!**
