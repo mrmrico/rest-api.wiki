@@ -9,6 +9,7 @@ Examples:
 In terms of API design, you want to provide affordances to the user. This is anything you allow a user to do.
 
 For an API to be useful, these three must be aligned:
+
 1. what the API *allows* to be done
 1. what an API makes easy to do
 1. what the user wants to accomplish
